@@ -16,7 +16,7 @@ int main () {
         if (distance <= 6 && distance > 0){
             totaltargets ++;
             std::cout << distance << std::endl;
-            combineddistance + distance = finalcombineddistance;
+          finalcombineddistance = combineddistance + distance;
         }
 
     };
