@@ -10,13 +10,13 @@ int main () {
     float distance;
     int totaltargets = 0; 
     float combineddistance;
-    float finalcombineddistance;
+    float finalcombineddistance =0;
     
     for(float distance : distancereadings){
         if (distance <= 6 && distance > 0){
             totaltargets ++;
             std::cout << distance << std::endl;
-          finalcombineddistance = combineddistance + distance;
+          finalcombineddistance = combineddistance += distance;
         }
 
     };
