@@ -11,9 +11,10 @@ int main () {
     int totaltargets = 0; 
     
     for(float distance : distancereadings){
-        if (distance <= 6 && distance > 0)
-        std::cout << distance << std::endl;
-        totaltargets ++; 
+        if (distance <= 6 && distance > 0){
+            totaltargets ++;
+            std::cout << distance << std::endl;
+        }
     };
     
     std::cout << totaltargets;
