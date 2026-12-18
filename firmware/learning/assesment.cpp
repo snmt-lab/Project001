@@ -9,7 +9,7 @@ int main () {
     std::cout << "Radar Readings";
     float distance; 
     for(float distance : distancereadings){
-        if (distance < 6)
+        if (distance < 6 && distance > 0)
         std::cout << distance << std::endl;
     };
 
