@@ -15,7 +15,7 @@ else {
 }
 
 int main(){
-float distance = 0.0;
+float distance = 8.0;
 float maxdistance = 10;
 
     bool valid = isvalidDistance(distance, maxdistance);
