@@ -17,7 +17,8 @@ else {
 
 int main(){
 isvalidDistance(distance);
-
+bool valid = isvalidDistance(distance);
+std::cout << valid;
 return 0;
 }
 
