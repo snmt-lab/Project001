@@ -1,11 +1,11 @@
 #include <iostream>
 
 //
-float distance = 5.7;
+float distance = 0.0;
 
 
 //
-bool isvalidDistance(float distance){
+bool isvalidDistance(float distance, float maxdistance = 10){
 if (distance <= 6 && distance > 0){
     return true;
 } 
