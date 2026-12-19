@@ -27,12 +27,13 @@ int main () {
     };
     if (totaltargets <= 0){
         std::cout << "No targets found";
-    };
+    
     else{
     float averagedistance = combineddistance / totaltargets;
     
     std::cout << "total targets: "  << totaltargets << std::endl;
-    std::cout << "combined distance: " << combineddistance;
-    };    
+    std::cout << "combined distance: " << combineddistance << std::endl;
+    std::cout << "average distance: " << averagedistance;
+};   
     return 0;
 }
