@@ -36,4 +36,9 @@ int main () {
     std::cout << "average distance: " << averagedistance;
 };   
     return 0;
+
+
+
+    std::cout << std::endl;
+    isvalidDistanace();
 }
