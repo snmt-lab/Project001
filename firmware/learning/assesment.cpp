@@ -6,7 +6,7 @@ using namespace std;
 int main () {
 
     
-    float distancereadings[8] = {1.2, 2.4, 5.5, 5.9, 0.1, 6.9, 7.1, 2.4};
+    float distancereadings[8] = {1.2, 2.4, 5.7, 5.9, 0.1, 6.9, 7.1, 2.4};
     std::cout << "Radar Readings" << std::endl;
     float distance;
     int totaltargets = 0; 
@@ -27,7 +27,7 @@ int main () {
     };
     if (totaltargets <= 0){
         std::cout << "No targets found";
-    
+    }
     else{
     float averagedistance = combineddistance / totaltargets;
     
