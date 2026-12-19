@@ -40,5 +40,5 @@ int main () {
 
 
     std::cout << std::endl;
-    isvalidDistanace();
+    isvalidDistance();
 }
