@@ -11,9 +11,11 @@ int main () {
     float distance;
     int totaltargets = 0; 
     float combineddistance = 0;
-    
+    int totaltargetavg = 0;
     
     for(float distance : distancereadings){
+         totaltargetavg++;
+
         if (distance <= 6 && distance > 0){
             totaltargets ++;
             std::cout << distance << std::endl;
@@ -23,10 +25,10 @@ int main () {
         // average is all the total of all the numbers divided by how many numbers there are
 
     };
-    float averagedistance = combineddistance / totaltargets;
+    float averagedistance = combineddistance / totaltargetavg;
     
     std::cout << "total targets: "  << totaltargets << std::endl;
     std::cout << "combined distance: " << combineddistance;
-    std::cout
+        
     return 0;
 }
