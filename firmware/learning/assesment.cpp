@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-
+float averagedistance = 0;
 
 int main () {
 
@@ -42,6 +42,6 @@ int main () {
 
 
 
-    std::cout << std::endl;
-    isvalidDistance();
+
+    
 }
