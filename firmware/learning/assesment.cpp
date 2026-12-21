@@ -12,13 +12,18 @@ int main () {
     int totaltargets = 0; 
     float combineddistance = 0;
     float averagedistance = 0;
-    
+    float closestdistance =7;
+
+
+
     for(float distance : distancereadings){
-         
+        
+
         if (distance <= 6 && distance > 0){
             totaltargets ++;
             std::cout << distance << std::endl;
             combineddistance += distance;
+
         }
         // you have to also calculate the average 
         // average is all the total of all the numbers divided by how many numbers there are
@@ -28,6 +33,11 @@ int main () {
         
         std::cout << "No targets found";
     }
+    if(distance < closestdistance){
+        closestdistance = distance;
+    }
+    
+    
     else{
         
         
@@ -38,7 +48,13 @@ int main () {
     std::cout << "combined distance: " << combineddistance << std::endl;
     std::cout << "average distance: " << averagedistance;
 };   
-    return 0;   
+    std::cout << "closest distance: " << closestdistance << std::endl;
+
+
+
+
+
+return 0;   
 
 
 
