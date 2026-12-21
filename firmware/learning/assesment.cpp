@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-float averagedistance = 0;
+
 
 int main () {
 
@@ -11,7 +11,7 @@ int main () {
     float distance;
     int totaltargets = 0; 
     float combineddistance = 0;
-    
+    float averagedistance = 0;
     
     for(float distance : distancereadings){
          
@@ -25,14 +25,14 @@ int main () {
 
     };
     if (totaltargets <= 0 && combineddistance == 0){
-        float averagedistance = 0;
+        
         std::cout << "No targets found";
     }
     else{
         
         
     
-
+    averagedistance = combineddistance / totaltargets;
     
     std::cout << "total targets: "  << totaltargets << std::endl;
     std::cout << "combined distance: " << combineddistance << std::endl;
