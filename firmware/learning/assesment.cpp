@@ -15,10 +15,6 @@ int main () {
     float closestdistance =7;
 
 
-
-    for(float distance : distancereadings){
-        
-
         if (distance <= 6 && distance > 0){
             totaltargets ++;
             std::cout << distance << std::endl;
@@ -50,7 +46,7 @@ int main () {
 };   
     std::cout << "closest distance: " << closestdistance << std::endl;
 
-
+ 
 
 
 
