@@ -5,30 +5,48 @@ using namespace std;
 
 int main () {
 
-    
-    float distancereadings[8] = {1.2, 2.4, 5.7, 5.9, 0.1, 6.9, 7.1, 2.4};
+      float distancereadings[8] = {1.2, 2.4, 5.7, 5.9, 0.1, 6.9, 7.1, 2.4};
     std::cout << "Radar Readings" << std::endl;
     float distance;
     int totaltargets = 0; 
     float combineddistance = 0;
     float averagedistance = 0;
     float closestdistance =7;
-
+    bool notargets
+    
+    
+    for (float distance : distancereadings){
 
         if (distance <= 6 && distance > 0){
             totaltargets ++;
-            std::cout << distance << std::endl;
-            combineddistance += distance;
+             combineddistance += distance;
+         
+        if(distance < closestdistance){
+            closestdistance = distance;
+
+        }     
+        if(distance == 0 && combineddistance == 0){
+            std::cout <<  "no targets";
+            notargets = true;
+            
+        };
+
+
+
+    }
+       
+           
+
 
         }
         // you have to also calculate the average 
         // average is all the total of all the numbers divided by how many numbers there are
 
     };
-    if (totaltargets <= 0 && combineddistance == 0){
+    
         
-        std::cout << "No targets found";
-    }
+
+    
     if(distance < closestdistance){
         closestdistance = distance;
     }
@@ -50,10 +68,5 @@ int main () {
 
 
 
-return 0;   
-
-
-
-
-    
+return 0;      
 }
