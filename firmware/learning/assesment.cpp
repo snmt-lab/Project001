@@ -25,20 +25,21 @@ int main () {
             closestdistance = distance;
 
         }     
-        if(distance == 0 && combineddistance == 0){
-            std::cout <<  "no targets";
-            notargets = true;
+        
+
 
         };
 
-
+        if(distance == 0 && combineddistance == 0){
+            std::cout <<  "no targets";
+            notargets = true;
 
     }
        
         }
         // you have to also calculate the average 
         // average is all the total of all the numbers divided by how many numbers there are
-
+    
     averagedistance = combineddistance / totaltargets;
    
     std::cout << "total targets: "  << totaltargets << std::endl;
