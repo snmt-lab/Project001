@@ -24,41 +24,29 @@ int main () {
         if(distance < closestdistance){
             closestdistance = distance;
 
-        }     
-        
-
-
-        };
-
-
-
-    }
-       
-
-  
+        }
+    };
         // you have to also calculate the average 
         // average is all the total of all the numbers divided by how many numbers there are
     
-
-       
-    averagedistance = combineddistance / totaltargets;
+        averagedistance = combineddistance / totaltargets;
    
     std::cout << "total targets: "  << totaltargets << std::endl;
     std::cout << "combined distance: " << combineddistance << std::endl;
     std::cout << "average distance: " << averagedistance;
 
     std::cout << "closest distance: " << closestdistance << std::endl;
-
- 
-
-
-    };
-       if(distance == 0 && combineddistance == 0){
+        
+            if(distance == 0){
             std::cout <<  "no targets";
             notargets = true;
         }    
-    
-    return 0
+ 
 
-
+        return 0;
+    }
 };
+
+
+
+
