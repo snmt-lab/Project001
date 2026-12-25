@@ -30,16 +30,17 @@ int main () {
 
         };
 
-        if(distance == 0 && combineddistance == 0){
-            std::cout <<  "no targets";
-            notargets = true;
+
 
     }
        
-        }
+
+  
         // you have to also calculate the average 
         // average is all the total of all the numbers divided by how many numbers there are
     
+
+       
     averagedistance = combineddistance / totaltargets;
    
     std::cout << "total targets: "  << totaltargets << std::endl;
@@ -52,5 +53,12 @@ int main () {
 
 
     };
-        return 0
+       if(distance == 0 && combineddistance == 0){
+            std::cout <<  "no targets";
+            notargets = true;
+        }    
+    
+    return 0
+
+
 };
